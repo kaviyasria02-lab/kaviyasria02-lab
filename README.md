@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm Kaviya 
 
-<!--
-**kaviyasria02-lab/kaviyasria02-lab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- VLSI Student  
+- Verilog Designer  
+- Learning Python for VLSI Automation  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##  Skills
+- Verilog HDL
+- Digital Electronics
+- Python (Basics)
+
+---
+
+##  Projects
+- Half Adder using Verilog
+- Full Adder using Verilog
+- Multiplexer and Demultiplexer
+- Encoder & Decoder
+
+---
+
+##  Career Goal
+- To become a VLSI Design Engineer
+
+---
+
+##  Contact
+- LinkedIn: https://www.linkedin.com/in/kaviyasri-a-0a67a33a0
